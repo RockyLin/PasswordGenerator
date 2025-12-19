@@ -2,5 +2,31 @@ const characters = ["A","B","C","D","E","F","G","H","I","J","K","L","M","N","O"
 "/"];
 
 
+let pass1EL = document.getElementById("pass1")
+let pass2EL = document.getElementById("pass2")
 
 
+
+
+function generate() {
+    
+    let password1 = ""
+    for(let i = 0; i < 15; i++) {
+        password1 += getRandomCharacter()
+    }
+
+    let password2 = ""
+    for(let i = 0; i < 15; i++) {
+        password2 += getRandomCharacter()
+    }
+
+    pass1EL.textContent= password1
+    pass2EL.textContent = password2
+}
+
+function getRandomCharacter() {
+    let i = Math.floor(Math.random() * characters.length)
+    console.log("index: " + i);
+    
+    return characters[i]
+}

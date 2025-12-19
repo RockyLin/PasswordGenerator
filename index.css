@@ -73,4 +73,13 @@ body {
     height: 39px;
     flex: 1;
     border-radius: 6px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.password-text{
+    color: rgba(85, 249, 145, 1);
+    font-weight: 500;
+    font-size: 16px;
 }

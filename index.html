@@ -10,11 +10,15 @@
             <div class="content">
                 <h1 class="title">Generate a<br><span class="greenText">random password</span></h1>
                 <p class="hint">Never use an insecure password again.</p>
-                <button class="buttonGenerate">Generate password</button>
+                <button class="buttonGenerate" onclick="generate()">Generate password</button>
                 <div class="line"></div>
                 <div class="passwords">
-                    <div class="password"></div>
-                    <div class="password"></div>
+                    <div class="password">
+                        <p class="password-text" id="pass1"></p>
+                    </div>
+                    <div class="password">
+                        <p class="password-text" id="pass2"></p>
+                    </div>
                 </div>
                     
             </div>
