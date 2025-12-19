@@ -1,3 +1,76 @@
 body {
     margin: 0;
+    background-color: black;
+    font-family: "Inter", sans-serif;
+}
+
+.container {
+    width: 550px;
+    height: 550px;
+    background-color: rgba(31, 41, 55, 1);
+    margin: 100px auto;
+    border:6px solid white;
+    border-radius: 20px;
+    /* padding:115px 52px ; */
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.content {
+    width: 446px;
+}
+
+.title {
+    font-family: "Karla", sans-serif;
+    color: white;
+    font-size: 40px;
+    font-weight: 800;
+    margin-bottom: 0px;
+}
+
+.greenText {
+    color: #41DA7B;
+}
+
+.hint {
+    font-weight: 400;
+    font-size: 20px;
+    color: rgba(213, 212, 216, 1);
+    font-family: "Inter", sans-serif;
+    margin-top: 10px;
+    margin-bottom: 0px;
+}
+
+.buttonGenerate {
+    background-color: rgba(16, 185, 129, 1);
+    padding: 10px 15px;
+    border: none;
+    border-radius: 6px;
+    font-weight: 500;
+    font-size: 16px;
+    color: white;
+    margin-top: 50px;
+    margin-bottom: 0px;
+}
+
+.line {
+    background-color: rgba(47, 62, 83, 1);
+    height: 1px;
+    margin-top: 35px;
+    margin-bottom: 35px;
+}
+
+.passwords {
+    margin-top: 0px;
+    display: flex;
+    justify-content: space-between;
+    gap: 24px;
+}
+
+.password{
+    background-color: rgba(39, 53, 73, 1);
+    height: 39px;
+    flex: 1;
+    border-radius: 6px;
 }
