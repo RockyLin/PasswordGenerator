@@ -5,28 +5,61 @@ const characters = ["A","B","C","D","E","F","G","H","I","J","K","L","M","N","O"
 let pass1EL = document.getElementById("pass1")
 let pass2EL = document.getElementById("pass2")
 
-
-
+var numberCB = document.getElementById("number")
+let alphabeticCB = document.getElementById("alphabetic")
+let numberInputCB = document.getElementById("numberInput")
 
 function generate() {
+
+    let hasNumber = numberCB.checked 
+    let hasAlphabet = alphabeticCB.checked 
+    let count =  numberInputCB.value
     
     let password1 = ""
-    for(let i = 0; i < 15; i++) {
-        password1 += getRandomCharacter()
+    for(let i = 0; i < count; i++) {
+        password1 += getRandomCharacter(hasNumber, hasAlphabet)
     }
 
     let password2 = ""
-    for(let i = 0; i < 15; i++) {
-        password2 += getRandomCharacter()
+    for(let i = 0; i < count; i++) {
+        password2 += getRandomCharacter(hasNumber, hasAlphabet)
     }
 
     pass1EL.textContent= password1
     pass2EL.textContent = password2
 }
 
-function getRandomCharacter() {
-    let i = Math.floor(Math.random() * characters.length)
-    console.log("index: " + i);
+function getRandomCharacter(hasNumber, hasAlphabet) {
+
     
-    return characters[i]
+    while(true){
+        let i = Math.floor(Math.random() * characters.length)
+        // console.log("index: " + i);
+        let str = characters[i]
+
+        if(!hasNumber && isStringInteger(str)){
+            console.log("give up number:" + str)
+            continue
+        }
+
+        if(!hasAlphabet && isStringAlphabet(str)){
+            console.log("give up alphabet:" + str)
+            continue
+        }
+
+        return str
+    } 
+}
+
+function preventKeyboardInput(event) {
+    event.preventDefault();
+}
+
+function isStringInteger(str) {
+    const num = Number(str)
+    return Number.isInteger(num)
+}
+
+function isStringAlphabet(str) {
+    return /^[A-Za-z]+$/.test(str)
 }

@@ -10,7 +10,27 @@
             <div class="content">
                 <h1 class="title">Generate a<br><span class="greenText">random password</span></h1>
                 <p class="hint">Never use an insecure password again.</p>
-                <button class="buttonGenerate" onclick="generate()">Generate password</button>
+                <div class="buttons">
+                    <button class="buttonGenerate" onclick="generate()">Generate password</button>
+                    <div class="gap20"></div>
+                    <div class="customOptions">
+                        <span class="option">
+                            <input type="checkbox" id="number">
+                            <label for="number">number</label>
+                        </span>
+                        
+                        <span class="option">
+                            <input type="checkbox" id="alphabetic">
+                            <label for="alphabetic">letters</label>
+                        </span>
+                        
+                        <span class="option">
+                            <input type="number" onkeydown="preventKeyboardInput(event)" value="6" max="10" min="4" id="numberInput">
+                            <label for="numberInput">number of characters(4- 10)</label>                        
+                        </span>
+                    </div>
+                </div>
+                
                 <div class="line"></div>
                 <div class="passwords">
                     <div class="password">

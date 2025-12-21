@@ -2,6 +2,10 @@ body {
     margin: 0;
     background-color: black;
     font-family: "Inter", sans-serif;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+    text-rendering: optimizeLegibility;
+    /* text-align: center; */
 }
 
 .container {
@@ -50,8 +54,8 @@ body {
     font-weight: 500;
     font-size: 16px;
     color: white;
-    margin-top: 50px;
-    margin-bottom: 0px;
+    width: max-content;
+    white-space: nowrap;
 }
 
 .line {
@@ -82,4 +86,33 @@ body {
     color: rgba(85, 249, 145, 1);
     font-weight: 500;
     font-size: 16px;
+}
+
+.customOptions {
+    margin-top: 10px;
+}
+
+label {
+    color: white;
+}
+
+.option {
+    margin-right: 10px;
+}
+
+.buttons {
+    margin-top: 50px;
+    margin-bottom: 0px;
+    
+    display: inline-flex;
+    align-items: center;
+}
+
+.customOptions {
+    display: flex;
+    flex-direction: column;
+}
+
+.gap20 {
+    width: 20px;
 }
